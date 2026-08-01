@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎯 Decision Picker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="main-container">
+        <h1>🎯 Decision Picker</h1>
+        <h2>Can't decide?</h2>
+        <p class="main-paragraph-text">Add your options and let chance decide</p>
+        <div class="input-container stack">
+            <input type="text" id="optionInput" placeholder="Type an option..." aria-label="Enter an option">
+            <button class="btn-style" type="button" id="addOptionBtn"> + Add option</button>
+        </div>
+        <div id="current-options-container">
+            <div class="options-section">
+            <h3>Current options</h3>
+            <div id="options">
+                <p id="emptyMessage">No options added yet.</p>
+            </div>
+            </div>
+        </div>
+        <button id="pickBtn" class="btn-style">🎲 Pick one</button>
+        <div class="result-container stack">
+            <h3>✨ Your choice</h3>
+            <p id="selectedOption">Your decision will appear here</p>
+            <button class="btn-style" id="copyBtn">📋 Copy</button>
+        </div>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
